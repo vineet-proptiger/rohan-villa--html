@@ -88,12 +88,12 @@ window.IMAGES = {
 
 // Gallery & Amenities Text Labels (1 place se sabhi labels update karein)
 window.GALLERY_LABELS = {
-  gallery1: "Serene Lakeside Greens & Architectural Towers",
-  gallery2: "Iconic Architectural Towers & Sky Decks",
+  gallery1: "Architectural Elevation & Sky-Deck Terrace",
+  gallery2: "Serene Lakeside Greens & Woodland Park",
   gallery3: "Grand Clubhouse & Landscaped Gardens",
-  gallery4: "Classic Gabled Villament Enclave",
+  gallery4: "Grand Entrance Gateway & Landscaped Driveway",
   gallery5: "Evening Elevation & Poolside Cabanas",
-  gallery6: "Private Balcony Deck & Panoramic Views"
+  gallery6: "Central Green Park & Palm Grove"
 };
 
 window.AMENITY_LABELS = {
