@@ -55,35 +55,35 @@ window.BASE_URL = window.DOMAIN_NAME.replace(/\/+$/, "");
 // ===============================================================
 // 4. Project Images (1 place se sabhi images manage karein)
 // ===============================================================
-window.LOGO_IMAGE = "/images/logo/logo.webp";
+window.LOGO_IMAGE = "images/logo/logo.webp";
 
 window.IMAGES = {
   logo: window.LOGO_IMAGE,
-  banner1: "/images/hero/banner1.webp",
-  banner2: "/images/hero/banner2.webp",
-  smDevice1: "/images/hero/smDevice1.webp",
-  smDevice2: "/images/hero/smDevice2.webp",
-  leafIcon: "/images/hero/leaf-transparent.png",
-  overview: "/images/overview/overview.webp",
-  highlightsBg: "/images/highlights/highlight.webp",
-  developerBg: "/images/devloper/dev.webp",
-  footerBg: "/images/footer/footer.webp",
-  masterplan: "/images/masterplan/masterplan.webp",
-  unit1Plan: "/images/masterplan/2bhk.webp",
-  unit2Plan: "/images/masterplan/3bhk.webp",
-  unit3Plan: "/images/masterplan/3bhk.webp",
-  unit4Plan: "/images/masterplan/3bhk.webp",
-  gallery1: "/images/gallery/g1.webp",
-  gallery2: "/images/gallery/g2.webp",
-  gallery3: "/images/gallery/g3.webp",
-  gallery4: "/images/gallery/g4.webp",
-  gallery5: "/images/gallery/g5.webp",
-  gallery6: "/images/gallery/g6.webp",
-  amenity1: "/images/amenities/a1.webp",
-  amenity2: "/images/amenities/a2.webp",
-  amenity3: "/images/amenities/a3.webp",
-  amenity4: "/images/amenities/a4.webp",
-  amenity5: "/images/amenities/a5.webp"
+  banner1: "images/hero/banner1.webp",
+  banner2: "images/hero/banner2.webp",
+  smDevice1: "images/hero/smDevice1.webp",
+  smDevice2: "images/hero/smDevice2.webp",
+  leafIcon: "images/hero/leaf-transparent.png",
+  overview: "images/overview/overview.webp",
+  highlightsBg: "images/highlights/highlight.webp",
+  developerBg: "images/devloper/dev.webp",
+  footerBg: "images/footer/footer.webp",
+  masterplan: "images/masterplan/masterplan.webp",
+  unit1Plan: "images/masterplan/2bhk.webp",
+  unit2Plan: "images/masterplan/3bhk.webp",
+  unit3Plan: "images/masterplan/3bhk.webp",
+  unit4Plan: "images/masterplan/3bhk.webp",
+  gallery1: "images/gallery/g1.webp",
+  gallery2: "images/gallery/g2.webp",
+  gallery3: "images/gallery/g3.webp",
+  gallery4: "images/gallery/g4.webp",
+  gallery5: "images/gallery/g5.webp",
+  gallery6: "images/gallery/g6.webp",
+  amenity1: "images/amenities/a1.webp",
+  amenity2: "images/amenities/a2.webp",
+  amenity3: "images/amenities/a3.webp",
+  amenity4: "images/amenities/a4.webp",
+  amenity5: "images/amenities/a5.webp"
 };
 
 // Gallery & Amenities Text Labels (1 place se sabhi labels update karein)
