@@ -88,20 +88,20 @@ window.IMAGES = {
 
 // Gallery & Amenities Text Labels (1 place se sabhi labels update karein)
 window.GALLERY_LABELS = {
-  gallery1: "Modern Luxury Villament Facade & Private Parking",
-  gallery2: "High-Rise Architectural Towers & Greens",
+  gallery1: "Serene Lakeside Greens & Architectural Towers",
+  gallery2: "Iconic Architectural Towers & Sky Decks",
   gallery3: "Grand Clubhouse & Landscaped Gardens",
   gallery4: "Classic Gabled Villament Enclave",
-  gallery5: "Terraced Sky Gardens & Wooden Louvers",
+  gallery5: "Evening Elevation & Poolside Cabanas",
   gallery6: "Private Balcony Deck & Panoramic Views"
 };
 
 window.AMENITY_LABELS = {
-  amenity1: "Grand Clubhouse & Swimming Pool",
+  amenity1: "Outdoor Sports Turf & Futsal Court",
   amenity2: "Kids' Play Area & Central Lawn",
-  amenity3: "Multipurpose Hall & Pet Park",
-  amenity4: "Jogging Track & Landscaped Walkway",
-  amenity5: "State-of-the-Art Gymnasium & Yoga Spaces"
+  amenity3: "Indoor Squash Court",
+  amenity4: "Infinity Swimming Pool & Sun Deck",
+  amenity5: "State-of-the-Art Gymnasium"
 };
 
 
