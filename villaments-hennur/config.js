@@ -39,7 +39,7 @@ window.UNIT_1_PRICE = window.PROJECT_PRICE;
 window.MAP_EMBED_URL = "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3887.3387885915913!2d77.62672049999999!3d13.014084599999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae171e2f9917d3%3A0xa89ad8fa1447f15a!2sHennur%20Main%20Rd%2C%20Bengaluru%2C%20Karnataka!5e0!3m2!1sen!2sin!4v1796964358069!5m2!1sen!2sin";
 window.MAP_LABEL = window.PROJECT_LOCATION;
 
-window.SHEET_NAME = "Gurgaon";
+window.SHEET_NAME = "Bangalore";
 window.SECRET_KEY = "6c7f9ad8b2a1e0f4d5a8c0b9f6e2a4d190";
 
 window.SHEET_WEBHOOK = "https://script.google.com/macros/s/AKfycbw2MGrCI0lVGZZD049RrqM52ubNIHHZLzuk7mIg9KMVacJREV9sw05jnPMvT5OeNtWt/exec";
